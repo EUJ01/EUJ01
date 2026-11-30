@@ -26,7 +26,7 @@
   *ACL Rolling Review (under review)*<br>
   <img src="assets/sparkle.svg" width="14" height="14"> Code-LLM attention does not find the flawed line beyond simple line-length baselines.
 
-- **TRoPE-TUL: Trajectory-User Linking via Spatio-Temporal Rotary Position Embedding**<br>
+- **TRoPE-TUL: Trajectory-User Linking with Place-Aware Attention over Full Trajectories**<br>
   *Pattern Recognition (under review)*<br>
   <img src="assets/sparkle.svg" width="14" height="14"> Links movement trajectories to users with spatio-temporal rotary position embeddings. Extended from my undergraduate thesis.
 
