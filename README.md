@@ -1,7 +1,7 @@
 # Ezharuddin Jubaer
 
 **ML researcher** · Researcher, Center for Computational & Data Sciences (CCDS), Independent University, Bangladesh<br>
-<img src="assets/paper.svg" width="18" height="18"> **ECCV 2026 publication** · 3 more papers under review (WACV 2027, ACL Rolling Review, Pattern Recognition)<br>
+<img src="assets/paper.svg" width="18" height="18"> **ECCV 2026 publication** · 2 more papers under review (ACL Rolling Review, Pattern Recognition)<br>
 <img src="assets/cap.svg" width="18" height="18"> **Seeking a fully funded PhD position, Fall 2027**<br>
 <img src="assets/sparkle.svg" width="18" height="18"> Off the clock: **papercraft** and **LEGO Technic**
 
@@ -19,7 +19,7 @@
   <img src="assets/sparkle.svg" width="14" height="14"> Co-developed the annotation pipeline, supervised and reviewed the annotation, and built synthetic form-filling data generation.
 
 - **Khondo: A Multimodal Benchmark for Document Packet Splitting of Bangla Forms**<br>
-  *WACV 2027 (in review)* · [arXiv](https://arxiv.org/abs/2607.21780)<br>
+  *arXiv preprint* · [arXiv](https://arxiv.org/abs/2607.21780)<br>
   <img src="assets/sparkle.svg" width="14" height="14"> Models group pages into documents well but fail to restore page order once pages are shuffled.
 
 - **Between the Line and the Verdict: Attention Evidence in Code LLM Vulnerability Detection**<br>
