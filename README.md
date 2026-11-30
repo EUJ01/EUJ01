@@ -28,7 +28,7 @@
 
 - **TRoPE-TUL: Trajectory-User Linking with Place-Aware Attention over Full Trajectories**<br>
   *Pattern Recognition (under review)*<br>
-  <img src="assets/sparkle.svg" width="14" height="14"> Links movement trajectories to users with spatio-temporal rotary position embeddings. Extended from my undergraduate thesis.
+  <img src="assets/sparkle.svg" width="14" height="14"> Links movement trajectories to users with place-aware attention over full trajectories. Extended from my undergraduate thesis.
 
 ### <img src="assets/terminal.svg" width="22" height="22"> Research toolkit
 `Python` `PyTorch` `vLLM` `QLoRA` `DPO` `multimodal LLMs` `Grad-CAM` `Integrated Gradients` `LaTeX`
